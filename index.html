@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lineamientos Identidad Corporativa CENIGRAF - Grafos 2025</title>
+    <meta name="description" content="Brief de requerimientos para el concurso de identidad visual y creación de personaje en Grafos 2025 - CENIGRAF SENA">
+    
+    <!-- Google Fonts: Fuentes oficiales SENA (Montserrat y Roboto) -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ========================================
+           IDENTIDAD INSTITUCIONAL SENA - COLOMBIA
+           ======================================== */
+        
+        :root {
+            /* Paleta oficial SENA */
+            --sena-verde: #006633;
+            --sena-amarillo: #FFCC00;
+            --sena-azul: #003366;
+            --sena-gris-claro: #F5F5F5;
+            --sena-gris-medio: #666666;
+            --sena-blanco: #FFFFFF;
+            --sena-negro: #000000;
+            
+            /* Tipografía oficial */
+            --font-titulos: 'Montserrat', sans-serif;
+            --font-texto: 'Roboto', sans-serif;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: var(--font-texto);
+            background-color: var(--sena-blanco);
+            color: var(--sena-negro);
+            line-height: 1.6;
+            padding: 20px;
+        }
+        
+        /* Encabezado institucional */
+        header {
+            background: linear-gradient(135deg, var(--sena-verde) 0%, var(--sena-azul) 100%);
+            color: var(--sena-blanco);
+            padding: 20px;
+            text-align: center;
+            border-bottom: 8px solid var(--sena-amarillo);
+            position: relative;
+        }
+        
+        .logo-sena {
+            width: 120px;
+            height: auto;
+            position: absolute;
+            top: 20px;
+            left: 20px;
+        }
+        
+        .logo-cenigraf {
+            width: 70px;
+            height: auto;
+            position: absolute;
+            top: 20px;
+            right: 20px;
+        }
+        
+        h1 {
+            font-family: var(--font-titulos);
+            font-weight: 700;
+            font-size: 2.2rem;
+            margin: 10px 0;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .subtitle {
+            font-size: 1.1rem;
+            font-weight: 400;
+            opacity: 0.9;
+        }
+        
+        .meta-info {
+            margin-top: 15px;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+        
+        /* Contenedor principal */
+        .container {
+            max-width: 1100px;
+            margin: 30px auto;
+            background: var(--sena-blanco);
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        
+        section {
+            padding: 30px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        section:last-child {
+            border-bottom: none;
+        }
+        
+        h2 {
+            font-family: var(--font-titulos);
+            color: var(--sena-verde);
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        h2::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 60px;
+            height: 4px;
+            background: var(--sena-amarillo);
+        }
+        
+        h3 {
+            font-family: var(--font-titulos);
+            color: var(--sena-azul);
+            font-size: 1.4rem;
+            margin: 20px 0 12px;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        
+        ul, ol {
+            margin: 15px 0;
+            padding-left: 25px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        /* Tablas */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 0.95rem;
+        }
+        
+        th {
+            background: var(--sena-verde);
+            color: var(--sena-blanco);
+            padding: 12px;
+            text-align: left;
+            font-family: var(--font-titulos);
+            font-weight: 600;
+        }
+        
+        td {
+            padding: 12px;
+            border-bottom: 1px solid #ddd;
+            vertical-align: top;
+        }
+        
+        tr:nth-child(even) {
+            background-color: var(--sena-gris-claro);
+        }
+        
+        /* Bloques destacados */
+        .highlight {
+            background: linear-gradient(90deg, var(--sena-amarillo) 0%, #ffd633 100%);
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            font-weight: 500;
+            color: var(--sena-negro);
+            border-left: 6px solid var(--sena-verde);
+        }
+        
+        /* Footer institucional */
+        footer {
+            background: var(--sena-azul);
+            color: var(--sena-blanco);
+            text-align: center;
+            padding: 25px;
+            font-size: 0.9rem;
+        }
+        
+        .footer-logo {
+            width: 60px;
+            margin: 10px auto;
+            display: block;
+        }
+        
+        .contact {
+            margin-top: 10px;
+            font-weight: 500;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .logo-sena, .logo-cenigraf {
+                position: static;
+                display: inline-block;
+                margin: 0 10px;
+            }
+            
+            h1 {
+                font-size: 1.8rem;
+            }
+            
+            table, th, td {
+                font-size: 0.85rem;
+            }
+            
+            section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="images/white.png" alt="Logo SENA" class="logo-sena">
+        <img src="images/logo.png" alt="Logo CENIGRAF" class="logo-cenigraf">
+        
+        <br>
+        <h1>Lineamientos para la Construcción de la Identidad Corporativa de CENIGRAF</h1>
+        <p class="subtitle">Evento Pedagógico Grafos 2025 - Concurso de Marca</p>
+        <div class="meta-info">
+            <p><strong>Servicio Nacional de Aprendizaje - SENA</strong></p>
+            <p>Centro para la Industria de la Comunicación Gráfica - CENIGRAF</p>
+            <p>Bogotá, Colombia | 14 de noviembre de 2025</p>
+        </div>
+    </header>
+
+    <div class="container">
+
+        <!-- Introducción -->
+        <section id="introduccion">
+            <h2>Introducción</h2>
+            <p>El <strong>Servicio Nacional de Aprendizaje (SENA)</strong>, a través de su <strong>Centro para la Industria de la Comunicación Gráfica (CENIGRAF)</strong>, fundado en 1967 en Bogotá, Colombia, se posiciona como un referente en la formación técnica y tecnológica en el sector de la comunicación gráfica.</p>
+            
+            <p>CENIGRAF ofrece programas innovadores en especialidades como:</p>
+            <ul>
+                <li>Fotografía</li>
+                <li>Serigrafía</li>
+                <li>Encuadernación</li>
+                <li>Flexografía y Offset</li>
+                <li>Desarrollo de Medios Gráficos Visuales</li>
+                <li>ADSO</li>
+                <li>Impresión Digital</li>
+                <li>Laboratorio de Tintas y Papel</li>
+                <li>Producción Multimedia</li>
+                <li>Audiovisuales</li>
+                <li>Laboratorio 3D</li>
+            </ul>
+
+            <div class="highlight">
+                <p><strong>Misión:</strong> Invertir en el desarrollo social y técnico de los trabajadores colombianos, formando profesionales competentes que impulsen la industria gráfica con metodologías de aprendizaje innovadoras y valor agregado.</p>
+            </div>
+
+            <h3>Valores Institucionales</h3>
+            <ul>
+                <li><strong>Transformamos ambientes</strong>: Innovamos espacios educativos para fomentar la creatividad.</li>
+                <li><strong>Tejemos cultura</strong>: Integramos el patrimonio cultural en la formación gráfica.</li>
+                <li><strong>Irradiamos color</strong>: Celebramos la vitalidad y diversidad a través del diseño.</li>
+                <li><strong>Comunicamos ideas</strong>: Transmitimos mensajes claros y impactantes.</li>
+                <li><strong>Damos vida a los sueños</strong>: Apoyamos el emprendimiento y la realización personal.</li>
+                <li><strong>Nos expresamos creativamente</strong>: Promovemos la libertad expresiva en todas las disciplinas.</li>
+            </ul>
+
+            <p>En el marco del evento <strong>Grafos 2025</strong>, programado para el <strong>27 y 28 de noviembre de 2025</strong>, se lanza el <strong>Concurso de Construcción de Marca para CENIGRAF</strong>. Este concurso, dividido en dos partes integradas (<strong>1. Identidad Visual</strong> y <strong>2. Creación de Personaje</strong>), busca involucrar a aprendices, instructores, aliados y visitantes en un espacio de interacción, visibilización y co-creación.</p>
+        </section>
+
+        <!-- Objetivos -->
+        <section id="objetivos">
+            <h2>Objetivos del Concurso Grafos 2025</h2>
+            
+            <h3>Objetivo General</h3>
+            <p>Desarrollar una identidad corporativa integral para CENIGRAF que integre elementos visuales y un personaje narrativo, posicionando al centro como líder en formación gráfica innovadora y culturalmente arraigada en Colombia.</p>
+            
+            <h3>Objetivos Específicos</h3>
+            <ol>
+                <li>Fomentar la participación activa de aprendices en la co-creación de la marca, alineada con los valores institucionales.</li>
+                <li>Generar propuestas que unifiquen la identidad visual con un personaje coherente, enfatizando la sinergia entre ambos elementos.</li>
+                <li>Visibilizar las potencialidades de CENIGRAF durante el evento, a través de muestras de proyectos en especialidades gráficas.</li>
+                <li>Premiar las propuestas más innovadoras, creativas y viables para su implementación institucional.</li>
+            </ol>
+        </section>
+
+        <!-- Brief Requerimientos -->
+        <section id="brief">
+            <h2>Brief de Requerimientos para la Construcción de la Identidad Corporativa</h2>
+            <p>Este brief sirve como guía estructurada para los participantes del concurso. <strong>Todas las propuestas deben considerar la coherencia total entre la identidad visual y el personaje</strong>: el diseño visual debe inspirar y complementar al personaje, y viceversa, creando una narrativa unificada que "haga juego" en tono, estilo y mensaje.</p>
+
+            <h3>1. Contexto y Background</h3>
+            <ul>
+                <li><strong>Público Objetivo</strong>: Aprendices (18-30 años), instructores, aliados empresariales, emprendedores del sector gráfico y visitantes de Grafos.</li>
+                <li><strong>Tono y Personalidad</strong>: Innovador, creativo, inclusivo, culturalmente bogotano y colombiano. Evocar transformación, color, expresión y sueños realizados.</li>
+                <li><strong>Restricciones</strong>: Neutralidad política e institucional del SENA; evitar elementos de alto costo.</li>
+            </ul>
+
+            <h3>2. Requerimientos para la Identidad Visual (Parte 1)</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Elemento</th>
+                        <th>Requerimientos Específicos</th>
+                        <th>Criterios de Evaluación</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Logotipo</strong></td>
+                        <td>Diseño principal y versión simplificada. Incorporar tintas, impresoras, colores bogotanos. Escalable.</td>
+                        <td>Originalidad, versatilidad, legibilidad.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Paleta de Colores</strong></td>
+                        <td>3-5 primarios vibrantes. Incluir códigos HEX/RGB/CMYK.</td>
+                        <td>Armonía, accesibilidad, alineación con valores.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Tipografía</strong></td>
+                        <td>Fuente principal sans-serif moderna + secundaria serif. Máx. 2 familias.</td>
+                        <td>Legibilidad, personalidad creativa.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Elementos Gráficos</strong></td>
+                        <td>Iconos, patrones (texturas de papel, serigrafía). Moodboard 5-10 imágenes.</td>
+                        <td>Coherencia temática, versatilidad.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Aplicaciones</strong></td>
+                        <td>Mockups: tarjeta, banner web, señalética Grafos 2025.</td>
+                        <td>Viabilidad de implementación.</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>3. Requerimientos para la Creación de Personaje (Parte 2)</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Aspecto</th>
+                        <th>Requerimientos Específicos</th>
+                        <th>Criterios de Evaluación</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Perfil</strong></td>
+                        <td>Nombre memorable. Joven adulto, diverso. Rol: guía creativo.</td>
+                        <td>Relevancia a valores.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Diseño Visual</strong></td>
+                        <td>Estilo 2D/3D animable. Accesorios de especialidades. 3-5 expresiones.</td>
+                        <td>Integración con identidad visual.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Narrativa</strong></td>
+                        <td>Backstory (200 palabras). Uso en campañas y recorrido.</td>
+                        <td>Coherencia, potencial pedagógico.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Sinergia</strong></td>
+                        <td>Usar misma paleta, patrones y tipografía. Ej: logo como accesorio.</td>
+                        <td>Unidad narrativa.</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>4. Proceso de Participación en Grafos 2025</h3>
+            <ul>
+                <li><strong>27 nov. mañana</strong>: Presentación del brief. Preinscripción.</li>
+                <li><strong>27 nov. tarde</strong>: Recorrido por ambientes. Hoja de ruta.</li>
+                <li><strong>28 nov.</strong>: Entrega y premiación al mediodía.</li>
+                <li><strong>Entregables</strong>: PDF + archivos fuente (Adobe Suite), máx. 10 páginas.</li>
+            </ul>
+
+            <h3>Criterios de Evaluación</h3>
+            <ul>
+                <li><strong>Creatividad e Innovación (30%)</strong></li>
+                <li><strong>Coherencia e Integración (30%)</strong></li>
+                <li><strong>Viabilidad Técnica (20%)</strong></li>
+                <li><strong>Impacto Pedagógico (20%)</strong></li>
+            </ul>
+        </section>
+
+        <!-- Conclusión -->
+        <section id="conclusion">
+            <h2>Conclusión y Llamado a la Acción</h2>
+            <div class="highlight">
+                <p><strong>Grafos 2025</strong> no es solo un evento: es la oportunidad para que los aprendices de CENIGRAF den vida a nuestra identidad, tejiendo cultura, color e ideas en una marca que irradie orgullo senaísta.</p>
+            </div>
+            <p><strong>¡Participa, crea y transforma!</strong> Inscríbete ya y sé parte de esta historia gráfica.</p>
+        </section>
+    </div>
+
+    <footer>
+        <img src="https://www.sena.edu.co/es-co/Noticias/PublishingImages/logo-sena-blanco.png" alt="SENA Blanco" class="footer-logo">
+        <p><strong>SENA: Formando para el futuro de Colombia.</strong></p>
+        <p class="contact">Contacto: <a href="mailto:cenigraf@sena.edu.co" style="color: var(--sena-amarillo);">cenigraf@sena.edu.co</a></p>
+        <p>Consulta el blog oficial: <a href="https://comunicaciongraficasena.blogspot.com/" target="_blank" style="color: var(--sena-amarillo);">comunicaciongraficasena.blogspot.com</a></p>
+    </footer>
+
+</body>
+</html>
